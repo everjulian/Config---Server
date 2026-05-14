@@ -1,0 +1,4 @@
+server:
+  port: 8081
+
+mensaje: "Hola desde Config Server para Categoria Service (modo native)"

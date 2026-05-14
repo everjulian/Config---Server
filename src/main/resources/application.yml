@@ -1,0 +1,17 @@
+server:
+  # Puse el puerto 8888 porque es el puerto estándar que todos esperan usar para el Config Server.
+  port: 8888
+
+spring:
+  application:
+    name: config-server
+  profiles:
+    # Puse esto en modo 'native' para no obligarnos a usar un repositorio de GitHub todavía,
+    # permitiendo leer las configuraciones desde nuestra propia computadora.
+    active: native
+  cloud:
+    config:
+      server:
+        native:
+          # Puse esta ruta para decirle al servidor: "Toma las configuraciones que están dentro de la carpeta config-repo"
+          search-locations: file:./config-repo
